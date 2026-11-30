@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour apprev="21089" appversion="7.1.15" hassounds="0" start="node3">
+  <panorama id="node3">
+    <input height="3600" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="3600">
+      <level height="3600" predecode="0" preload="0" width="3600"/>
+      <level height="1800" predecode="0" preload="0" width="1800"/>
+      <level height="900" predecode="0" preload="0" width="900"/>
+      <level height="450" predecode="1" preload="1" width="450"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="142.277">
+      <start fov="85.6865" pan="-37.1749" projection="4" tilt="-69.5066"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-90"/>
+      <max fov="100" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="28.61" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 5:40 PM" description="" heading="142.277" info="" latitude="15.82342687" longitude="108.23667397" nodeid="node3" source="" tags="Diem_08_NhaTho_NguXa_TraKieu" title="Nha_tho_Ngu_xa_Tra_Kieu"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="8.41657" id="Point01" pan="-30.0826" skinid="ht_node_UAV" target="3.5/-34.0/74.5" tilt="0" title="Nha_tho_Ngu_xa_Tra_Kieu" url="{node4}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="10.00" enabled="1" horizonfromdefview="0" nodedelay="0.00" nodefilter="" noderandom="1" returntohorizon="0.000" speed="0.100" startloaded="0" useanimation="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node4">
+    <input height="3600" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="3600">
+      <level height="3600" predecode="0" preload="0" width="3600"/>
+      <level height="1800" predecode="0" preload="0" width="1800"/>
+      <level height="900" predecode="0" preload="0" width="900"/>
+      <level height="450" predecode="1" preload="1" width="450"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="179.253">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-90"/>
+      <max fov="100" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="7.39" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 5:37 PM" description="" heading="179.253" info="" latitude="15.82335185" longitude="108.23668443" nodeid="node4" source="" tags="Diem_08_NhaTho_NguXa_TraKieu" title="Nha_tho_Ngu_xa_Tra_Kieu"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="8.41657" id="Point01" pan="186.893" skinid="ht_node_UAV" target="143.7/-90.0/80.8" tilt="0" title="Nha_tho_Ngu_xa_Tra_Kieu" url="{node3}"/>
+      <hotspot description="" distance="27.9612" id="Point02" pan="7.51763" skinid="ht_node_UAV" target="-167.7/-88.3/111.2" tilt="0" title="Nha_tho_Ngu_xa_Tra_Kieu" url="{node1}"/>
+      <hotspot description="" distance="30.035" id="Point03" pan="32.9034" skinid="ht_node_UAV" target="43.4/-38.7/100.0" tilt="0" title="Nha_tho_Ngu_xa_Tra_Kieu" url="{node2}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="10.00" enabled="1" horizonfromdefview="0" nodedelay="0.00" nodefilter="" noderandom="1" returntohorizon="0.000" speed="0.100" startloaded="0" useanimation="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node1">
+    <input height="3600" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="3600">
+      <level height="3600" predecode="0" preload="0" width="3600"/>
+      <level height="1800" predecode="0" preload="0" width="1800"/>
+      <level height="900" predecode="0" preload="0" width="900"/>
+      <level height="450" predecode="1" preload="1" width="450"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="5.94817">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-90"/>
+      <max fov="100" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="6.29" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 5:38 PM" description="" heading="5.94817" info="" latitude="15.823103" longitude="108.236722" nodeid="node1" source="" tags="Diem_08_NhaTho_NguXa_TraKieu" title="Nha_tho_Ngu_xa_Tra_Kieu"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="27.9612" id="Point01" pan="14.2128" skinid="ht_node_UAV" target="-177.1/-90.0/111.2" tilt="0" title="Nha_tho_Ngu_xa_Tra_Kieu" url="{node4}"/>
+      <hotspot description="" distance="12.9028" id="Point02" pan="-38.8752" skinid="ht_node_UAV" target="32.5/-28.6/100.0" tilt="6.54" title="Nha_tho_Ngu_xa_Tra_Kieu" url="{node2}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="10.00" enabled="1" horizonfromdefview="0" nodedelay="0.00" nodefilter="" noderandom="1" returntohorizon="0.000" speed="0.100" startloaded="0" useanimation="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node2">
+    <input height="3600" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="3600">
+      <level height="3600" predecode="0" preload="0" width="3600"/>
+      <level height="1800" predecode="0" preload="0" width="1800"/>
+      <level height="900" predecode="0" preload="0" width="900"/>
+      <level height="450" predecode="1" preload="1" width="450"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-90"/>
+      <max fov="100" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="5.29" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 5:39 PM" description="" heading="0" info="" latitude="15.823127" longitude="108.236840" nodeid="node2" source="" tags="Diem_08_NhaTho_NguXa_TraKieu" title="Nha_tho_Ngu_xa_Tra_Kieu"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="12.9028" id="Point01" pan="101.937" skinid="ht_node_UAV" target="99.5/-90.0/100.0" tilt="0" title="Nha_tho_Ngu_xa_Tra_Kieu" url="{node1}"/>
+      <hotspot description="" distance="30.035" id="Point02" pan="6.08035" skinid="ht_node_UAV" target="-177.5/-79.8/100.0" tilt="1.4" title="Nha_tho_Ngu_xa_Tra_Kieu" url="{node4}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="10.00" enabled="1" horizonfromdefview="0" nodedelay="0.00" nodefilter="" noderandom="1" returntohorizon="0.000" speed="0.100" startloaded="0" useanimation="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <masternode>
+    <userdata author="" comment="" copyright="" description="" tags="" title="Nhà thờ Tiền Hiền Ngũ xã Trà Kiệu"/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map googlecustomstylecode="" id="Map01" index="0" mapmaxzoom="18" mapprovider="custom" mapstyle="streets" mapurltemplate="http://mt0.google.com/vt/lyrs=s&amp;hl=vi&amp;x={x}&amp;y={y}&amp;z={z}&#xa;" title="" type="web"/>
+</tour>
